@@ -2,7 +2,7 @@
 
 # 👋 Hey there, I'm Ahmed Habib Mezni!
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=DevOps+%26+Cloud+Engineer+%40+QuantumStack;Ansible%2C+GitOps+%26+CI%2FCD;Kubernetes+%26+OpenShift;Built+a+VM-to-OpenShift+Migration+Platform;Always+Learning+New+Technologies!" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Cloud+%26+DevOps+Engineer+%40+QuantumStack;OpenShift%2C+Kubernetes+%26+OpenStack;Ansible%2C+GitOps+%26+CI%2FCD;Built+a+VM-to-OpenShift+Migration+Platform;Always+Learning+New+Technologies!" alt="Typing SVG" />
 
 </div>
 
@@ -17,7 +17,7 @@
 
 <div align="center">
 
-### 🎯 Open to DevOps & Cloud Engineer opportunities
+### 🎯 Open to Cloud & DevOps Engineer opportunities
 
 [![Contact](https://img.shields.io/badge/💼_Open_to_Opportunities-2EA44F?style=for-the-badge)](mailto:ahmedhabibmezni@gmail.com)
 [![Resume](https://img.shields.io/badge/📄_Resume-FF5722?style=for-the-badge)](https://ahmedhabibmezni.github.io/Files/Papiers/Cv__English.pdf)
@@ -32,17 +32,17 @@
 ```typescript
 const ahmed = {
     location: "Tunis, Tunisia 🇹🇳",
-    currentRole: "DevOps & Cloud Engineer @ QuantumStack (07/2026 – present)",
+    currentRole: "Cloud & DevOps Engineer @ QuantumStack (07/2026 – present)",
     education: "Engineering Degree in IT Architecture and Cloud Computing @ ESPRIT, 07/2026",
     specialization: "IT Architecture & Cloud Computing",
-    previousRole: "DevOps & Cloud Engineer, 6-month end-of-study internship @ Next Step: built ShiftWise, a VM-to-OpenShift migration platform 🔄",
-    currentFocus: ["Ansible", "GitOps & CI/CD", "DevSecOps", "Kubernetes & OpenShift", "Observability"],
+    previousRole: "Cloud & DevOps Engineer, 6-month end-of-study internship @ Next Step: built ShiftWise, a VM-to-OpenShift migration platform 🔄",
+    currentFocus: ["Cloud Infrastructure", "Kubernetes & OpenShift", "Ansible", "GitOps & CI/CD", "DevSecOps", "Observability"],
     interests: ["Cloud-Native Apps", "Infrastructure as Code", "Automation"],
     funFact: "I automated 3 hours of weekly work... now that's efficiency! ⚡"
 };
 ```
 
-💡 **DevOps & Cloud Engineer at QuantumStack**, running live multi-server infrastructure with Ansible, GitHub Actions, Docker, Linux and Prometheus/Grafana. Before that I built **ShiftWise**, a VM migration platform delivered on a bare-metal OpenShift 4.18 cluster, and an **OpenStack** private cloud from scratch. I also work with Kubernetes, Argo CD, FastAPI and Spring Boot, with working knowledge of AWS.
+💡 **Cloud & DevOps Engineer at QuantumStack**, running live multi-server infrastructure with Ansible, GitHub Actions, Docker, Linux and Prometheus/Grafana. Before that I built **ShiftWise**, a VM migration platform delivered on a bare-metal OpenShift 4.18 cluster, and an **OpenStack** private cloud from scratch. I also work with Kubernetes, Argo CD, FastAPI and Spring Boot, with working knowledge of AWS.
 
 🌍 **Open-source enthusiast** | 🚀 **Tech explorer** | 💡 **Lifelong learner**
 
@@ -50,7 +50,7 @@ const ahmed = {
 
 ## 💼 Current Role
 
-### DevOps & Cloud Engineer @ QuantumStack · 07/2026 – present
+### Cloud & DevOps Engineer @ QuantumStack · 07/2026 – present
 _Live multi-server blockchain infrastructure · Tunis, Tunisia_
 
 - 🚀 Operate infrastructure and deployments across **5 servers**, using a release pipeline I built: Git tag-driven releases for 4 platform services, digest-pinned Docker images, keyless cosign signing, blue/green cutover and automatic rollback after a failed 90-second health check
