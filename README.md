@@ -35,7 +35,7 @@ const ahmed = {
     currentRole: "DevOps & Cloud Engineer @ QuantumStack (07/2026 – present)",
     education: "Engineering Degree in IT Architecture and Cloud Computing @ ESPRIT, 07/2026",
     specialization: "IT Architecture & Cloud Computing",
-    previousRole: "DevOps & Cloud Engineer, 6-month internship @ Next Step: built ShiftWise, a VM-to-OpenShift migration platform 🔄",
+    previousRole: "DevOps & Cloud Engineer, 6-month end-of-study internship @ Next Step: built ShiftWise, a VM-to-OpenShift migration platform 🔄",
     currentFocus: ["Ansible", "GitOps & CI/CD", "DevSecOps", "Kubernetes & OpenShift", "Observability"],
     interests: ["Cloud-Native Apps", "Infrastructure as Code", "Automation"],
     funFact: "I automated 3 hours of weekly work... now that's efficiency! ⚡"
@@ -53,10 +53,10 @@ const ahmed = {
 ### DevOps & Cloud Engineer @ QuantumStack · 07/2026 – present
 _Live multi-server blockchain infrastructure · Tunis, Tunisia_
 
-- 🚀 Operate infrastructure and deployments across **5 servers and 10 repositories**, using a release pipeline I built: Git tag-driven releases, digest-pinned Docker images, keyless cosign signing, blue/green cutover and automatic rollback inside a 90-second health window
-- ⚙️ Automated full server provisioning with **47 Ansible playbooks and 10 roles**: WireGuard mesh, firewall, SSH hardening, TLS, Docker, reverse proxies and a least-privilege deployment gateway
-- 🔐 Implemented **DevSecOps gates on 4 repositories** (Gitleaks, CodeQL, Trivy, govulncheck, actionlint, SHA-pinned actions), backed by 234 automated infrastructure tests in Python
-- 📈 Built the **Prometheus and Grafana** stack with 11 unit-tested alert rules, introduced nightly and pre-migration PostgreSQL backups, and led root-cause analysis on a full outage caused by a saturated filesystem
+- 🚀 Operate infrastructure and deployments across **5 servers**, using a release pipeline I built: Git tag-driven releases for 4 platform services, digest-pinned Docker images, keyless cosign signing, blue/green cutover and automatic rollback after a failed 90-second health check
+- ⚙️ Automated full server provisioning with **44 Ansible playbooks and 13 roles**: WireGuard mesh, firewall, SSH hardening, TLS, Docker, reverse proxies and a least-privilege deployment gateway
+- 🔐 Implemented **DevSecOps gates on 8 repositories** (Gitleaks, CodeQL, Trivy, govulncheck, actionlint, SHA-pinned actions), backed by 670+ automated infrastructure tests in Python
+- 📈 Wrote 16 unit-tested alert rules for the **Prometheus and Grafana** stack, introduced nightly and pre-migration PostgreSQL backups, and led root-cause analysis on a full outage caused by a saturated filesystem
 
 ---
 
@@ -79,6 +79,7 @@ _Live multi-server blockchain infrastructure · Tunis, Tunisia_
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white)
@@ -97,6 +98,7 @@ _Live multi-server blockchain infrastructure · Tunis, Tunisia_
 ![WireGuard](https://img.shields.io/badge/WireGuard-88171A?style=for-the-badge&logo=wireguard&logoColor=white)
 ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
 ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
+![Loki](https://img.shields.io/badge/Loki-F46800?style=for-the-badge&logo=grafana&logoColor=white)
 ![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white)
 ![Argo CD](https://img.shields.io/badge/Argo_CD-EF7B4D?style=for-the-badge&logo=argo&logoColor=white)
 ![Kustomize](https://img.shields.io/badge/Kustomize-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
@@ -127,7 +129,7 @@ _Live multi-server blockchain infrastructure · Tunis, Tunisia_
 
 ### 🏆 [ShiftWise: Intelligent VM-to-OpenShift Migration Platform](https://github.com/ahmedhabibmezni/ShiftWise)
 
-> ⭐ **My flagship project** · 5th-Year Engineering Internship (PFE) @ **Next Step**
+> ⭐ **My flagship project** · 6-month end-of-study internship (PFE) @ **Next Step**, 01/2026 – 07/2026
 
 <div align="center">
 
@@ -148,12 +150,12 @@ _Live multi-server blockchain infrastructure · Tunis, Tunisia_
 
 > An end-to-end platform that **automates migrating virtual machines** from heterogeneous hypervisors, including VMware vSphere/ESXi/Workstation, Hyper-V, libvirt/KVM, Proxmox VE and oVirt/RHV, plus **bare-metal Linux servers (P2V)** to **Red Hat OpenShift Virtualization (KubeVirt)**.
 
-- 🔍 **Auto-discovery** across **7 hypervisor sources** + physical Linux (P2V) over SSH
+- 🔍 **Auto-discovery** across **7 sources**, physical Linux servers over SSH (P2V) included
 - 🤖 **AI-driven compatibility analysis**: hybrid rules plus a scikit-learn classifier producing a 0–100 score with automatic migration-strategy selection
 - 🔄 Fully automated **6-stage pipeline** (Discovery → Analyze → Convert → Adapt → Migrate → Report), orchestrated asynchronously through **Celery + Redis**
 - 💽 Disk conversion (**VMDK/VHD/raw → QCOW2**) via `qemu-img` Kubernetes Jobs + guest-OS fixup with `libguestfs`
-- 🔐 Secure by design: **JWT auth**, **RBAC** (4 roles), **multi-tenancy**, and Fernet-encrypted cluster configs
-- ✅ **~85% backend test coverage**, SonarQube quality gate, and **one-command OpenShift deployment**
+- 🔐 Secure by design: **JWT auth**, **RBAC** (4 roles), **multi-tenancy**, and a Fernet-encrypted credential vault
+- ✅ **~85% test coverage**, SonarQube quality gate, and **one-command OpenShift deployment**
 
 **Stack:** `Python` `FastAPI` `SQLAlchemy` `React 19` `TypeScript` `Tailwind CSS` `Vite` `PostgreSQL` `Redis` `Celery` `OpenShift 4.18` `KubeVirt` `scikit-learn` `Docker`
 
@@ -161,26 +163,44 @@ _Live multi-server blockchain infrastructure · Tunis, Tunisia_
 
 ---
 
-### 🏥 [Dewini - Cloud-Native Medical Platform](https://github.com/ahmedhabibmezni/Dewini)
-> Revolutionary healthcare management system serving **1,000+ users**
+### ☁️ OpenStack Private Cloud
+> Full IaaS platform built from scratch · 10/2024 – 03/2025
 
-**Application stack:** `Spring Boot` `Angular` `Python` `Kubernetes` `Docker` `Ansible` `Azure AKS`
+**Stack:** `OpenStack` `Heat` `Ansible` `Kubernetes`
 
-**Infrastructure:** Built a private **OpenStack** cloud from zero with Keystone, Nova, Neutron, Cinder, Swift, Glance, Heat and Horizon. Heat templates and Ansible playbooks provisioned the nodes for a self-managed Kubernetes cluster hosting Dewini.
-
-- ✨ Microservices architecture with **99.5% uptime**
-- 🤖 AI-powered emergency triage
-- 🚀 CI/CD pipeline cutting deployment time by **75%**
+- 🏗️ Keystone, Nova, Neutron, Cinder, Swift, Glance, Heat and Horizon, deployed end to end
+- ⚙️ Nodes provisioned with Heat templates and Ansible playbooks, with a self-managed Kubernetes cluster on top
 
 ---
 
-### 📊 Centralized Log Monitoring System
-> Enterprise-grade observability for multi-server environments
+### 🏥 [Dewini - Cloud-Native Medical Platform](https://github.com/ahmedhabibmezni/Dewini)
+> Medical management platform on a hybrid cloud, OpenStack and Azure (AKS) · 03/2025 – 05/2025
 
-**Stack:** `Fluent Bit` `Grafana Loki` `Grafana` `Docker` `Kubernetes`
+**Stack:** `Spring Boot` `Angular` `Python` `Kubernetes` `Docker` `Ansible` `Azure AKS`
 
-- 📈 Improved observability by **40%**
-- ⚡ Reduced incident response time by **60%**
+- ✨ Spring Boot and Angular microservices on Kubernetes
+- 🤖 Python AI module for emergency triage
+- 🚀 CI/CD pipelines with Docker and Ansible
+
+---
+
+### 📊 [Centralized Log Monitoring](https://github.com/ahmedhabibmezni/DevSecOps-Internship)
+> 2-month engineering internship @ ESPRIT, Information Systems Department · 07/2025 – 09/2025
+
+**Stack:** `Fluent Bit` `Grafana Loki` `Grafana` `Docker`
+
+- 📈 Centralized the logs of 3 services to make incidents easier to investigate
+- 🐳 Standardized the monitoring deployment with Docker
+
+---
+
+### ✅ [To-Do App - Containerized Delivery Pipeline](https://github.com/ahmedhabibmezni/todolist-app)
+> Small app, complete delivery chain · 10/2025 – 11/2025
+
+**Stack:** `React` `Express` `Docker` `Kubernetes` `GitHub Actions` `Jenkins` `Trivy` `Prometheus` `Grafana`
+
+- 🔄 Multi-stage images built, scanned and deployed to Kubernetes through GitHub Actions and Jenkins
+- 📈 Custom application metrics in Prometheus and Grafana
 
 ---
 
@@ -194,10 +214,10 @@ _Live multi-server blockchain infrastructure · Tunis, Tunisia_
 
 ---
 
-### ✈️ [Luxury Seat - Travel Management](https://github.com/ahmedhabibmezni/LuxurySeat)
+### ✈️ Luxury Seat - Travel Management
 > Desktop app streamlining travel operations
 
-**Stack:** `C++` `QT Designer`
+**Stack:** `C++` `Qt Designer`
 
 - 📝 Manages **100+ customer records**
 - ⏱️ Reduced booking time by **40%**
@@ -208,14 +228,15 @@ _Live multi-server blockchain infrastructure · Tunis, Tunisia_
 
 > Building credentials aligned with my Cloud & DevOps focus.
 
-| Status | Certification |
+| Status | Certification or training |
 |:------:|---------------|
-| ✅ Obtained, 10/2025 | **AWS Academy Graduate, Cloud Foundations** |
-| ✅ Obtained, 10/2025 | **AWS Academy Graduate, Cloud Security Foundations** |
-| ✅ Obtained, 11/2025 | **AWS Academy Graduate, Cloud Operations** |
-| ✅ Obtained, 09/2025 | **Aviatrix Certified Engineer, Multicloud Network Associate** |
-| ✅ Obtained, 05/2024 | **CCNA, Switching, Routing and Wireless Essentials** |
-| ✅ Obtained, 11/2025 | **Hashgraph Developer Course** |
+| ✅ Certified, 09/2025 | **Aviatrix Multicloud Network Associate** (valid until 09/2028) |
+| ✅ Training badge, 11/2025 | **AWS Academy Graduate, Cloud Operations** |
+| ✅ Training badge, 10/2025 | **AWS Academy Graduate, Cloud Foundations** |
+| ✅ Training badge, 10/2025 | **AWS Academy Graduate, Cloud Security Foundations** |
+| ✅ Course badge, 04/2026 | **Cisco Network Security** |
+| ✅ Course badge, 09/2024 | **Cisco CCNA: Switching, Routing, and Wireless Essentials** |
+| ✅ Course, 11/2025 | **Hashgraph Developer Course** |
 | 🔄 In preparation | **Certified Kubernetes Administrator (CKA)** |
 | 🎯 Planned | **Red Hat Certified Specialist in OpenShift Administration (EX280)** |
 
@@ -245,18 +266,6 @@ _Live multi-server blockchain infrastructure · Tunis, Tunisia_
 </picture>
 
 </div>
-
----
-
-## ⏱️ Weekly Coding Stats
-
-<!--START_SECTION:waka-->
-
-```txt
-No activity tracked
-```
-
-<!--END_SECTION:waka-->
 
 ---
 
